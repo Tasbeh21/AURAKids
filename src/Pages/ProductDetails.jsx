@@ -9,7 +9,7 @@ export default function ProductDetails() {
   const [product, setProduct] = useState(null);
 
   useEffect(() => {
-    fetch("https://dummyjson.com/c/d87f-57e2-4025-9ee6")
+    fetch("https://dummyjson.com/c/8cd9-94b7-4b53-8075")
       .then((res) => res.json())
       .then((data) => {
         const foundProduct = data.products.find(

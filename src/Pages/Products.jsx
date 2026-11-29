@@ -5,10 +5,15 @@ export default function Products() {
   const [products, setProducts] = useState([]);
 
   useEffect(() => {
-    fetch("https://dummyjson.com/c/d87f-57e2-4025-9ee6")
+    fetch("https://dummyjson.com/c/8cd9-94b7-4b53-8075")
       .then((res) => res.json())
       .then((data) => {
-        console.log(data.products);
+        console.table(
+  data.products.map((product) => ({
+    name: product.title,
+    image: product.thumbnail,
+  }))
+);
         setProducts(data.products);
       })
       .catch((error) => {
